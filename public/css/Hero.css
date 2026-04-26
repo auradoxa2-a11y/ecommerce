@@ -1,0 +1,264 @@
+﻿/* /public/css/Hero.css */
+
+
+
+/* Extracted from inline style attributes and <style> blocks */
+
+
+
+/* Hero container max width */
+
+.max-w-[85rem] {
+
+  max-width: 85rem;
+
+}
+
+
+
+/* Centered container */
+
+.mx-auto {
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}
+
+
+
+/* Full width */
+
+.w-full {
+
+  width: 100%;
+
+}
+
+
+
+/* Absolute positioning for overlay */
+
+.absolute {
+
+  position: absolute;
+
+}
+
+
+
+.inset-0 {
+
+  top: 0;
+
+  right: 0;
+
+  bottom: 0;
+
+  left: 0;
+
+}
+
+
+
+/* Relative positioning for content container */
+
+.relative {
+
+  position: relative;
+
+}
+
+
+
+/* Image styling */
+
+.ictpa {
+
+  object-fit: cover;
+
+  width: 100%;
+
+  height: 100%;
+
+}
+
+
+
+/* Flexbox utilities */
+
+.flex {
+
+  display: flex;
+
+}
+
+
+
+.flex-col {
+
+  flex-direction: column;
+
+}
+
+
+
+.flex-wrap {
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.items-center {
+
+  align-items: center;
+
+}
+
+
+
+/* Gap between buttons */
+
+.q3gap {
+
+  gap: 0.75rem;
+
+}
+
+
+
+/* Button styling for hero links */
+
+.fcqoy:hover {
+
+  background-color: rgba(255, 255, 255, 0.2);
+
+}
+
+
+
+/* Dark mode adjustments */
+
+.dark .fcqoy {
+
+  background-color: rgba(0, 0, 0, 0.3);
+
+}
+
+
+
+.dark .fcqoy:hover {
+
+  background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+
+
+/* Responsive text sizes */
+
+@media (max-width: 640px) {
+
+  .btbr3 {
+
+    font-size: 2rem;
+
+    line-height: 2.25rem;
+
+  }
+
+  
+
+  .pj1on {
+
+    font-size: 1rem;
+
+    line-height: 1.5rem;
+
+  }
+
+}
+
+
+
+@media (min-width: 640px) and (max-width: 1024px) {
+
+  .btbr3 {
+
+    font-size: 3rem;
+
+    line-height: 3rem;
+
+  }
+
+}
+
+
+
+@media (min-width: 1024px) {
+
+  .btbr3 {
+
+    font-size: 3.75rem;
+
+    line-height: 3.75rem;
+
+  }
+
+}
+
+
+
+/* Hero image background overlay */
+
+.ihunb::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.4);
+
+  z-index: 1;
+
+}
+
+
+
+/* Ensure content appears above overlay */
+
+.relative .nnhrf {
+
+  z-index: 2;
+
+}
+
+
+
+/* Center content vertically and horizontally */
+
+.b70oy {
+
+  position: absolute;
+
+  top: 50%;
+
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  width: 100%;
+
+  max-width: 48rem;
+
+  text-align: center;
+
+  padding: 1rem;
+
+}
+

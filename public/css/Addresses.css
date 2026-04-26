@@ -1,0 +1,546 @@
+﻿/* /public/css/Addresses.css */
+
+
+
+/* Extracted from inline style attributes and <style> blocks */
+
+
+
+/* Theme selector styles */
+
+.theme-selector-option[data-value="light"] .theme-selector-icon {
+
+  background-color: #ffffff;
+
+  border-color: #e5e7eb;
+
+}
+
+
+
+/* Table and layout styles */
+
+.w-full {
+
+  width: 100%;
+
+}
+
+
+
+.max-w-[85rem] {
+
+  max-width: 85rem;
+
+}
+
+
+
+.mx-auto {
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}
+
+
+
+/* Sidebar navigation active state */
+
+.bg-sidebar-nav-active {
+
+  background-color: var(--color-primary-50);
+
+  color: var(--color-primary-700);
+
+}
+
+
+
+/* Dark mode sidebar active state */
+
+.dark .bg-sidebar-nav-active {
+
+  background-color: var(--color-primary-900);
+
+  color: var(--color-primary-300);
+
+}
+
+
+
+/* Carousel specific styles */
+
+.hs-carousel-slide {
+
+  transition: transform 0.5s ease-in-out;
+
+}
+
+
+
+/* Rating input specific styles */
+
+.rating-input:checked \~ label {
+
+  color: var(--color-primary-500);
+
+}
+
+
+
+.rating-input:focus-visible \~ label {
+
+  outline: 2px solid var(--color-primary-500);
+
+  outline-offset: 2px;
+
+}
+
+
+
+/* Rating star input hover effect */
+
+.rating-input:not(:checked) \~ label:hover,
+
+.rating-input:not(:checked) \~ label:hover \~ label {
+
+  color: var(--color-primary-400);
+
+}
+
+
+
+/* Select dropdown container */
+
+.hs-select {
+
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+
+}
+
+
+
+/* Modal animations */
+
+.hs-overlay-open\:duration-500 {
+
+  transition-duration: 500ms;
+
+}
+
+
+
+.hs-overlay-open\:opacity-100 {
+
+  opacity: 1;
+
+}
+
+
+
+.hs-overlay-open\:mt-7 {
+
+  margin-top: 1.75rem;
+
+}
+
+
+
+.hs-overlay-open\:translate-x-0 {
+
+  transform: translateX(0);
+
+}
+
+
+
+/* Carousel navigation styles */
+
+.hs-carousel-prev,
+
+.hs-carousel-next {
+
+  transition: all 0.2s ease-in-out;
+
+}
+
+
+
+.hs-carousel-prev:hover,
+
+.hs-carousel-next:hover {
+
+  background-color: rgba(0, 0, 0, 0.05);
+
+}
+
+
+
+.hs-carousel-prev.hs-carousel-disabled,
+
+.hs-carousel-next.hs-carousel-disabled {
+
+  opacity: 0.5;
+
+  cursor: default;
+
+  pointer-events: none;
+
+}
+
+
+
+/* Address card removal animation */
+
+.hs-removing\:opacity-0 {
+
+  opacity: 0;
+
+  transition: opacity 0.2s ease-in-out;
+
+}
+
+
+
+/* Form input focus states */
+
+input:focus,
+
+textarea:focus,
+
+select:focus {
+
+  outline: none;
+
+  border-color: var(--color-primary-500);
+
+  box-shadow: 0 0 0 2px rgba(var(--color-primary-500-rgb), 0.2);
+
+}
+
+
+
+/* Button hover states */
+
+button:active {
+
+  transform: translateY(1px);
+
+}
+
+
+
+/* Scrollbar styling */
+
+[style*="::-webkit-scrollbar"] {
+
+  scrollbar-width: thin;
+
+}
+
+
+
+[style*="::-webkit-scrollbar"]::-webkit-scrollbar {
+
+  width: 0.5rem;
+
+}
+
+
+
+[style*="::-webkit-scrollbar"]::-webkit-scrollbar-track {
+
+  background: var(--color-gray-100);
+
+}
+
+
+
+[style*="::-webkit-scrollbar"]::-webkit-scrollbar-thumb {
+
+  background: var(--color-gray-300);
+
+  border-radius: 0;
+
+}
+
+
+
+[style*="::-webkit-scrollbar"]::-webkit-scrollbar-thumb:hover {
+
+  background: var(--color-gray-400);
+
+}
+
+
+
+/* Dark mode scrollbar */
+
+.dark [style*="::-webkit-scrollbar"]::-webkit-scrollbar-track {
+
+  background: var(--color-gray-800);
+
+}
+
+
+
+.dark [style*="::-webkit-scrollbar"]::-webkit-scrollbar-thumb {
+
+  background: var(--color-gray-600);
+
+}
+
+
+
+/* Modal close button positioning */
+
+.absolute {
+
+  position: absolute;
+
+}
+
+
+
+/* Carousel slide transitions */
+
+.hs-carousel-slide {
+
+  flex-shrink: 0;
+
+  width: 100%;
+
+}
+
+
+
+/* Responsive carousel navigation */
+
+@media (max-width: 640px) {
+
+  .hs-carousel-prev,
+
+  .hs-carousel-next {
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+  }
+
+}
+
+
+
+/* Card hover effects */
+
+.group:hover .group-hover\:text-primary-hover {
+
+  color: var(--color-primary-600);
+
+}
+
+
+
+.group:focus .group-focus\:text-primary-focus {
+
+  color: var(--color-primary-700);
+
+}
+
+
+
+/* Disabled button styles */
+
+button:disabled,
+
+button.disabled,
+
+input:disabled,
+
+textarea:disabled,
+
+select:disabled {
+
+  opacity: 0.5;
+
+  pointer-events: none;
+
+  cursor: not-allowed;
+
+}
+
+
+
+/* Default address badge */
+
+.default-address-badge {
+
+  background-color: var(--color-primary-50);
+
+  color: var(--color-primary-700);
+
+  border: 1px solid var(--color-primary-200);
+
+}
+
+
+
+.dark .default-address-badge {
+
+  background-color: rgba(var(--color-primary-500-rgb), 0.1);
+
+  color: var(--color-primary-500);
+
+  border-color: rgba(var(--color-primary-500-rgb), 0.2);
+
+}
+
+
+
+/* Checkbox and radio styling */
+
+input[type="checkbox"],
+
+input[type="radio"] {
+
+  transition: all 0.2s ease-in-out;
+
+}
+
+
+
+input[type="checkbox"]:checked,
+
+input[type="radio"]:checked {
+
+  background-color: var(--color-primary-500);
+
+  border-color: var(--color-primary-500);
+
+}
+
+
+
+/* Alert gradient background for free shipping */
+
+.free-shipping-alert {
+
+  background: linear-gradient(to right, #f97316, #9333ea, #4338ca);
+
+}
+
+
+
+.dark .free-shipping-alert {
+
+  background: linear-gradient(to right, #ea580c, #7e22ce, #4338ca);
+
+}
+
+
+
+/* Add address card hover effect */
+
+.add-address-card:hover {
+
+  border-color: var(--color-primary-500);
+
+  background-color: rgba(var(--color-primary-500-rgb), 0.05);
+
+}
+
+
+
+/* Product card image container */
+
+.product-card-image {
+
+  background-color: #f3f4f6;
+
+  border-radius: 0.5rem;
+
+  overflow: hidden;
+
+}
+
+
+
+.dark .product-card-image {
+
+  background-color: #1f2937;
+
+}
+
+
+
+/* Rating star fill color */
+
+.rating-star-filled {
+
+  color: var(--color-primary-500);
+
+  fill: currentColor;
+
+}
+
+
+
+/* Select option selected state */
+
+.hs-selected\:bg-select-item-active {
+
+  background-color: var(--color-primary-50);
+
+}
+
+
+
+.dark .hs-selected\:bg-select-item-active {
+
+  background-color: var(--color-primary-900);
+
+}
+
+
+
+/* Form input validation states */
+
+.input-error {
+
+  border-color: #ef4444;
+
+}
+
+
+
+.input-error:focus {
+
+  border-color: #ef4444;
+
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+
+}
+
+
+
+.input-success {
+
+  border-color: #10b981;
+
+}
+
+
+
+.input-success:focus {
+
+  border-color: #10b981;
+
+  box-shadow: 0
+

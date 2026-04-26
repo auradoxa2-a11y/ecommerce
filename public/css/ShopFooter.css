@@ -1,0 +1,298 @@
+﻿/* Extracted inline styles from footer.html */
+
+
+
+/* Theme CSS variables - from hs-brand-variables */
+
+:root[data-theme="theme-olive"],
+
+[data-theme="theme-olive"] {
+
+  --primary-50: var(--color-avocado-50);
+
+  --primary-100: var(--color-avocado-100);
+
+  --primary-200: var(--color-avocado-200);
+
+  --primary-300: var(--color-avocado-300);
+
+  --primary-400: var(--color-avocado-400);
+
+  --primary-500: var(--color-avocado-500);
+
+  --primary-600: var(--color-avocado-600);
+
+  --primary-700: var(--color-avocado-700);
+
+  --primary-800: var(--color-avocado-800);
+
+  --primary-900: var(--color-avocado-900);
+
+  --primary-950: var(--color-avocado-950);
+
+}
+
+
+
+/* ApexCharts tooltip customizations */
+
+.apexcharts-tooltip.apexcharts-theme-light {
+
+  background-color: transparent !important;
+
+  border: none !important;
+
+  box-shadow: none !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip {
+
+  background: var(--color-primary-600) !important;
+
+  border-color: var(--color-primary-600) !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip:after,
+
+.apexcharts-xaxistooltip:before {
+
+  border-bottom-color: var(--color-primary-600) !important;
+
+}
+
+
+
+/* Utility classes for responsive behavior and component styling */
+
+.rfrdb {
+
+  position: absolute;
+
+  width: 1px;
+
+  height: 1px;
+
+  padding: 0;
+
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+
+  border-width: 0;
+
+}
+
+
+
+/* Scrollbar styling for various components */
+
+[class*="scrollbar"] {
+
+  scrollbar-width: thin;
+
+}
+
+
+
+/* Dark mode support */
+
+.dark {
+
+  color-scheme: dark;
+
+}
+
+
+
+.light {
+
+  color-scheme: light;
+
+}
+
+
+
+/* Focus outlines for accessibility */
+
+.focus\:outline-hidden:focus {
+
+  outline: 2px solid transparent;
+
+  outline-offset: 2px;
+
+}
+
+
+
+/* Disabled state styles */
+
+.disabled\:opacity-50:disabled {
+
+  opacity: 0.5;
+
+}
+
+
+
+.disabled\:pointer-events-none:disabled {
+
+  pointer-events: none;
+
+}
+
+
+
+/* Dark mode active visibility helpers */
+
+.hs-dark-mode-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:flex {
+
+  display: flex;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+.hs-dark-mode-active\:flex {
+
+  display: none;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+/* Dark mode button visibility */
+
+.hs-dark-mode-active\:flex {
+
+  display: none;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:flex {
+
+  display: flex;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+/* Ensure proper stacking for after pseudo-elements */
+
+.after\:absolute {
+
+  position: absolute;
+
+}
+
+
+
+.after\:top-1\/2 {
+
+  top: 50%;
+
+}
+
+
+
+.after\:end-0 {
+
+  right: 0;
+
+}
+
+
+
+.after\:inline-block {
+
+  display: inline-block;
+
+}
+
+
+
+.after\:size-[3px] {
+
+  width: 3px;
+
+  height: 3px;
+
+}
+
+
+
+.after\:bg-surface-3 {
+
+  background-color: var(--color-surface-3);
+
+}
+
+
+
+.after\:rounded-full {
+
+  border-radius: 9999px;
+
+}
+
+
+
+.after\:-translate-y-1\/2 {
+
+  transform: translateY(-50%);
+
+}
+
+
+
+/* Hide after pseudo-element on last child */
+
+.last\:after\:hidden:last-child::after {
+
+  display: none;
+
+}
+

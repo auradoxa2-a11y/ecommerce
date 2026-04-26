@@ -1,0 +1,172 @@
+﻿/* /public/css/OrderCheckup.css */
+
+/* Extracted inline styles from the HTML file */
+
+
+
+/* Styles for the tooltip */
+
+.hs-tooltip .hs-tooltip-content {
+
+  transition: opacity 0.2s ease-in-out;
+
+  z-index: 10;
+
+}
+
+
+
+/* Styles for tabs content */
+
+[role="tabpanel"].hidden {
+
+  display: none;
+
+}
+
+
+
+/* Ensure proper display for active tab contents */
+
+[role="tabpanel"]:not(.hidden) {
+
+  display: block;
+
+}
+
+
+
+/* Styles for password toggle button */
+
+.hs-password-active\:hidden {
+
+  display: inline-block;
+
+}
+
+
+
+.hs-password-active\:block {
+
+  display: none;
+
+}
+
+
+
+/* Styles for the active state of the password toggle */
+
+.hs-password-active .hs-password-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+.hs-password-active .hs-password-active\:block {
+
+  display: inline-block;
+
+}
+
+
+
+/* Styles for the checkbox grid */
+
+.tex4h.hfud4.oskez {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 0.5rem;
+
+}
+
+
+
+/* Styles for the tooltip toggle button */
+
+.hs-tooltip-toggle {
+
+  cursor: pointer;
+
+}
+
+
+
+/* Styles for the tooltip content positioning */
+
+.l2ewm {
+
+  bottom: 100%;
+
+  margin-bottom: 0.5rem;
+
+}
+
+
+
+/* Ensure proper visibility for tooltip on hover */
+
+.hs-tooltip:hover .hs-tooltip-content {
+
+  opacity: 1;
+
+  visibility: visible;
+
+}
+
+
+
+/* Styles for the active tab button */
+
+.hs-tab-active.active {
+
+  color: var(--primary-600);
+
+}
+
+
+
+.hs-tab-active.active:after {
+
+  background-color: var(--primary-600);
+
+}
+
+
+
+/* Additional styles for obfuscated classes that might rely on inline styles */
+
+.absolute.psxec.m8htk.flex.items-center.le4bh.aimp4.cursor-pointer.n7lpx.z2z3a.focus\:outline-hidden.ti70c {
+
+  right: 0.75rem;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+}
+
+
+
+/* Styles for the radio buttons in the "Lookep by" section */
+
+input[type="radio"].hidden {
+
+  display: none;
+
+}
+
+
+
+label:has(input[type="radio"]:checked) {
+
+  border-color: var(--primary-600);
+
+  background-color: var(--primary-50);
+
+}
+

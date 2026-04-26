@@ -1,0 +1,186 @@
+﻿/* /public/css/MyOrders.css */
+
+/* Extracted inline styles from the HTML file */
+
+
+
+/* Styles for progressbars and other elements that had inline styles */
+
+.flex.w-full.j7l7b.ahypv.ftf66.overflow-hidden [role="progressbar"] {
+
+  /* Container for progress bars */
+
+}
+
+
+
+/* Progress bar fill styles */
+
+.uglyd {
+
+  transition: width 0.3s ease;
+
+}
+
+
+
+/* Styles for the rating stars container */
+
+.flex.flex-row-reverse.r49qf.items-center.azl7k {
+
+  direction: ltr;
+
+}
+
+
+
+/* Styles for carousel */
+
+.hs-carousel-body {
+
+  transition: transform 0.3s ease;
+
+}
+
+
+
+/* Ensure hidden elements are properly hidden */
+
+.hidden {
+
+  display: none;
+
+}
+
+
+
+/* Styles for tabs content */
+
+[role="tabpanel"].hidden {
+
+  display: none;
+
+}
+
+
+
+/* Ensure proper display for active tab contents */
+
+[role="tabpanel"]:not(.hidden) {
+
+  display: block;
+
+}
+
+
+
+/* Additional styles for obfuscated classes that might rely on inline styles */
+
+.absolute.ue5ra.u7uug.cursor-pointer.-translate-y-1\/2 {
+
+  right: 0.75rem;
+
+  top: 50%;
+
+}
+
+
+
+/* Styles for the overlay menus */
+
+.hs-overlay {
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+
+  opacity: 0;
+
+  transform: translateX(-100%);
+
+}
+
+
+
+.hs-overlay-open {
+
+  opacity: 1;
+
+  transform: translateX(0);
+
+}
+
+
+
+.hs-overlay-open\:translate-x-0 {
+
+  transform: translateX(0);
+
+}
+
+
+
+/* Ensure proper styling for carousel */
+
+.hs-carousel-slide {
+
+  flex: 0 0 auto;
+
+}
+
+
+
+/* Styles for the select dropdowns that might need positioning */
+
+.hs-select .absolute {
+
+  right: 0.75rem;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+}
+
+
+
+/* Styles for the star rating radio buttons */
+
+.peer:checked \~ .peer-checked\:text-primary-checked,
+
+.peer:hover \~ .peer-hover\:text-primary-checked {
+
+  color: var(--primary-600);
+
+}
+
+
+
+/* Styles for items being removed */
+
+.hs-removing\:opacity-0 {
+
+  opacity: 0;
+
+}
+
+
+
+/* Ensure proper transition for removing elements */
+
+.d5ksw {
+
+  transition: opacity 0.3s ease;
+
+}
+
+
+
+/* Styles for the sidebar active state */
+
+.bg-sidebar-nav-active {
+
+  background-color: var(--surface-active, rgba(0, 0, 0, 0.05));
+
+  font-weight: 500;
+
+}
+

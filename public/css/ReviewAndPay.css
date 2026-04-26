@@ -1,0 +1,498 @@
+﻿/* /public/css/ReviewAndPay.css */
+
+
+
+/* Extracted from inline style attributes and <style> blocks */
+
+
+
+/* Layout spacing utilities */
+
+.space-y-7 > * + * {
+
+  margin-top: 1.75rem;
+
+}
+
+
+
+.space-y-5 > * + * {
+
+  margin-top: 1.25rem;
+
+}
+
+
+
+.space-y-3 > * + * {
+
+  margin-top: 0.75rem;
+
+}
+
+
+
+.space-y-2 > * + * {
+
+  margin-top: 0.5rem;
+
+}
+
+
+
+.space-y-1 > * + * {
+
+  margin-top: 0.25rem;
+
+}
+
+
+
+/* Flex alignment */
+
+.items-center {
+
+  align-items: center;
+
+}
+
+
+
+.justify-between {
+
+  justify-content: space-between;
+
+}
+
+
+
+.flex-col {
+
+  flex-direction: column;
+
+}
+
+
+
+.flex-wrap {
+
+  flex-wrap: wrap;
+
+}
+
+
+
+/* Max width container */
+
+.max-w-[85rem] {
+
+  max-width: 85rem;
+
+}
+
+
+
+/* Margin utilities */
+
+.mx-auto {
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}
+
+
+
+.ms-auto {
+
+  margin-left: auto;
+
+}
+
+
+
+/* Width utilities */
+
+.w-full {
+
+  width: 100%;
+
+}
+
+
+
+/* Text sizes */
+
+.text-[13px] {
+
+  font-size: 13px;
+
+}
+
+
+
+/* Header positioning */
+
+header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 50;
+
+  background-color: var(--color-background);
+
+  backdrop-filter: blur(8px);
+
+}
+
+
+
+/* Main content padding */
+
+main {
+
+  padding-top: 1rem;
+
+  padding-bottom: 2rem;
+
+}
+
+
+
+/* Responsive padding */
+
+@media (min-width: 640px) {
+
+  main {
+
+    padding-top: 1.5rem;
+
+    padding-bottom: 3rem;
+
+  }
+
+}
+
+
+
+@media (min-width: 1024px) {
+
+  main {
+
+    padding-top: 2rem;
+
+    padding-bottom: 4rem;
+
+  }
+
+}
+
+
+
+/* Progress bar styles */
+
+[role="progressbar"] {
+
+  background-color: var(--color-gray-200);
+
+  border-radius: 9999px;
+
+}
+
+
+
+.dark [role="progressbar"] {
+
+  background-color: var(--color-gray-700);
+
+}
+
+
+
+.progress-bar-fill {
+
+  background-color: var(--color-primary-600);
+
+  border-radius: 9999px;
+
+  transition: width 0.3s ease;
+
+}
+
+
+
+/* Button focus styles */
+
+button:focus,
+
+a:focus {
+
+  outline: none;
+
+}
+
+
+
+/* Disabled styles */
+
+button:disabled,
+
+button.disabled,
+
+a.disabled {
+
+  opacity: 0.5;
+
+  pointer-events: none;
+
+  cursor: not-allowed;
+
+}
+
+
+
+/* Checkbox and radio styling */
+
+input[type="checkbox"]:checked,
+
+input[type="radio"]:checked {
+
+  background-color: var(--color-primary-500);
+
+  border-color: var(--color-primary-500);
+
+}
+
+
+
+/* Checkbox and radio transition */
+
+input[type="checkbox"],
+
+input[type="radio"] {
+
+  transition: all 0.2s ease-in-out;
+
+}
+
+
+
+/* Radio button custom styles */
+
+input[type="radio"] {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  background-color: transparent;
+
+  border: 1.5px solid var(--color-gray-300);
+
+  border-radius: 50%;
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+  position: relative;
+
+  cursor: pointer;
+
+}
+
+
+
+input[type="radio"]:checked {
+
+  border-color: var(--color-primary-500);
+
+  background-color: var(--color-primary-500);
+
+  box-shadow: inset 0 0 0 3px white;
+
+}
+
+
+
+.dark input[type="radio"]:checked {
+
+  box-shadow: inset 0 0 0 3px var(--color-gray-900);
+
+}
+
+
+
+/* Checkbox custom styles */
+
+input[type="checkbox"] {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  background-color: transparent;
+
+  border: 1.5px solid var(--color-gray-300);
+
+  border-radius: 0.25rem;
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+  position: relative;
+
+  cursor: pointer;
+
+}
+
+
+
+input[type="checkbox"]:checked {
+
+  border-color: var(--color-primary-500);
+
+  background-color: var(--color-primary-500);
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+
+  background-position: center;
+
+}
+
+
+
+/* Dropdown menu animations */
+
+.hs-dropdown-menu {
+
+  transition: opacity 0.15s ease, margin 0.15s ease;
+
+}
+
+
+
+.hs-dropdown-open > .hs-dropdown-menu {
+
+  opacity: 1;
+
+  visibility: visible;
+
+}
+
+
+
+/* Product image sizing */
+
+.product-image {
+
+  width: 4rem;
+
+  height: 4rem;
+
+  object-fit: cover;
+
+  border-radius: 0.375rem;
+
+}
+
+
+
+@media (min-width: 640px) {
+
+  .product-image {
+
+    width: 5rem;
+
+    height: 5rem;
+
+  }
+
+}
+
+
+
+/* Order summary section */
+
+.order-summary-section {
+
+  border-top: 1px solid var(--color-border);
+
+  padding-top: 1rem;
+
+  margin-top: 1rem;
+
+}
+
+
+
+.order-summary-section:first-child {
+
+  border-top: none;
+
+  padding-top: 0;
+
+  margin-top: 0;
+
+}
+
+
+
+/* Before pseudo-element for vertical separator */
+
+.before\:absolute::before {
+
+  content: "";
+
+  position: absolute;
+
+}
+
+
+
+.before\:inset-y-0::before {
+
+  top: 0;
+
+  bottom: 0;
+
+}
+
+
+
+.before\:start-1\/2::before {
+
+  left: 50%;
+
+}
+
+
+
+.before\:-z-1::before {
+
+  z-index: -1;
+
+}
+
+
+
+.before\:w-full::before {
+
+  width: 100%;
+
+}
+
+
+
+.before\:bg-background-1::before {
+
+  background-color: var(--color-background-1);
+
+}
+

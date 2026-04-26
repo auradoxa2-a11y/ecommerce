@@ -1,0 +1,188 @@
+﻿/* /public/css/PersonalInfo.css */
+
+/* Extracted inline styles from the HTML file */
+
+
+
+/* Styles for the image upload preview */
+
+.rv56y {
+
+  width: 3rem;
+
+  height: 3rem;
+
+  object-fit: cover;
+
+  border-radius: 9999px;
+
+}
+
+
+
+/* Styles for the sidebar active state */
+
+.bg-sidebar-nav-active {
+
+  background-color: var(--surface-active, rgba(0, 0, 0, 0.05));
+
+  font-weight: 500;
+
+}
+
+
+
+/* Styles for the collapse sections */
+
+.hs-collapse {
+
+  transition: height 0.2s ease-out;
+
+}
+
+
+
+.d5ksw {
+
+  transition-property: height;
+
+}
+
+
+
+/* Styles for the form inputs */
+
+.abuy9.aimp4.block.w-full {
+
+  display: block;
+
+}
+
+
+
+/* Styles for the breadcrumb separators */
+
+.bz4xx {
+
+  margin-left: 0.5rem;
+
+  margin-right: 0.5rem;
+
+}
+
+
+
+/* Ensure hidden elements are properly hidden */
+
+.hidden {
+
+  display: none;
+
+}
+
+
+
+/* Styles for the carousel */
+
+.hs-carousel-body {
+
+  transition: transform 0.3s ease;
+
+}
+
+
+
+.hs-carousel-slide {
+
+  flex: 0 0 auto;
+
+}
+
+
+
+/* Styles for tooltips */
+
+.hs-tooltip-content {
+
+  transition: opacity 0.2s ease-in-out;
+
+  z-index: 10;
+
+}
+
+
+
+/* Styles for the pin input fields in the 2FA modal */
+
+[data-hs-pin-input-item] {
+
+  width: 2.5rem;
+
+  text-align: center;
+
+}
+
+
+
+/* Additional styles for obfuscated classes that might rely on inline styles */
+
+.absolute.ue5ra.u7uug.cursor-pointer.-translate-y-1\/2 {
+
+  right: 0.75rem;
+
+  top: 50%;
+
+}
+
+
+
+/* Styles for the overlay menus */
+
+.hs-overlay {
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+
+  opacity: 0;
+
+  transform: translateX(-100%);
+
+}
+
+
+
+.hs-overlay-open {
+
+  opacity: 1;
+
+  transform: translateX(0);
+
+}
+
+
+
+.hs-overlay-open\:translate-x-0 {
+
+  transform: translateX(0);
+
+}
+
+
+
+/* Styles for the cart offcanvas */
+
+.cjsle {
+
+  right: -100%;
+
+  transition: right 0.3s ease;
+
+}
+
+
+
+.hs-overlay-open.cjsle {
+
+  right: 0;
+
+}
+

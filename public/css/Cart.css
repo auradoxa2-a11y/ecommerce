@@ -1,0 +1,516 @@
+﻿/* Extracted inline styles from Cart HTML */
+
+
+
+/* ApexCharts tooltip customizations */
+
+.apexcharts-tooltip.apexcharts-theme-light {
+
+  background-color: transparent !important;
+
+  border: none !important;
+
+  box-shadow: none !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip {
+
+  background: var(--color-primary-600) !important;
+
+  border-color: var(--color-primary-600) !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip:after,
+
+.apexcharts-xaxistooltip:before {
+
+  border-bottom-color: var(--color-primary-600) !important;
+
+}
+
+
+
+/* Theme CSS variables - from hs-brand-variables */
+
+:root[data-theme="theme-olive"],
+
+[data-theme="theme-olive"] {
+
+  --primary-50: var(--color-avocado-50);
+
+  --primary-100: var(--color-avocado-100);
+
+  --primary-200: var(--color-avocado-200);
+
+  --primary-300: var(--color-avocado-300);
+
+  --primary-400: var(--color-avocado-400);
+
+  --primary-500: var(--color-avocado-500);
+
+  --primary-600: var(--color-avocado-600);
+
+  --primary-700: var(--color-avocado-700);
+
+  --primary-800: var(--color-avocado-800);
+
+  --primary-900: var(--color-avocado-900);
+
+  --primary-950: var(--color-avocado-950);
+
+}
+
+
+
+/* Utility classes for accessibility */
+
+.rfrdb {
+
+  position: absolute;
+
+  width: 1px;
+
+  height: 1px;
+
+  padding: 0;
+
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+
+  border-width: 0;
+
+}
+
+
+
+/* Scrollbar styling for various components */
+
+[class*="scrollbar"] {
+
+  scrollbar-width: thin;
+
+}
+
+
+
+/* Dark mode support */
+
+.dark {
+
+  color-scheme: dark;
+
+}
+
+
+
+.light {
+
+  color-scheme: light;
+
+}
+
+
+
+/* Focus outlines for accessibility */
+
+.focus\:outline-hidden:focus {
+
+  outline: 2px solid transparent;
+
+  outline-offset: 2px;
+
+}
+
+
+
+/* Disabled state styles */
+
+.disabled\:opacity-50:disabled {
+
+  opacity: 0.5;
+
+}
+
+
+
+.disabled\:pointer-events-none:disabled {
+
+  pointer-events: none;
+
+}
+
+
+
+/* Carousel and accordion transitions */
+
+.hs-carousel-body {
+
+  transition: transform 0.4s ease;
+
+}
+
+
+
+/* Overlay styles */
+
+.hs-overlay {
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+
+}
+
+
+
+.hs-overlay-open\:opacity-100 {
+
+  opacity: 1;
+
+}
+
+
+
+.hs-overlay-open\:duration-500 {
+
+  transition-duration: 500ms;
+
+}
+
+
+
+.hs-overlay-open\:mt-7 {
+
+  margin-top: 1.75rem;
+
+}
+
+
+
+/* Select dropdown animations */
+
+.hs-select-dropdown {
+
+  transition: opacity 0.15s ease;
+
+}
+
+
+
+/* Modal styles */
+
+.modal-content {
+
+  max-height: calc(100vh - 56px);
+
+  min-height: calc(100vh - 56px);
+
+}
+
+
+
+/* Responsive adjustments */
+
+@media (max-width: 640px) {
+
+  .hs-carousel-pagination {
+
+    flex-direction: row !important;
+
+    overflow-x: auto !important;
+
+  }
+
+
+
+  .hs-carousel-pagination-item {
+
+    flex-shrink: 0;
+
+  }
+
+}
+
+
+
+/* Select component styles */
+
+.hs-select-disabled\:opacity-50:disabled {
+
+  opacity: 0.5;
+
+}
+
+
+
+.hs-select-disabled\:pointer-events-none:disabled {
+
+  pointer-events: none;
+
+}
+
+
+
+/* Alert close button styles */
+
+.zxocq {
+
+  transition: background-color 0.2s ease;
+
+}
+
+
+
+.zxocq:hover {
+
+  background-color: rgba(0, 0, 0, 0.05);
+
+}
+
+
+
+.dark .zxocq:hover {
+
+  background-color: rgba(255, 255, 255, 0.1);
+
+}
+
+
+
+/* Cart item styles */
+
+.mvv53 {
+
+  width: 100px;
+
+  flex-shrink: 0;
+
+}
+
+
+
+@media (min-width: 640px) {
+
+  .mvv53 {
+
+    width: 120px;
+
+  }
+
+}
+
+
+
+.kds15 {
+
+  border-radius: 0.75rem;
+
+  overflow: hidden;
+
+}
+
+
+
+.fyct5 {
+
+  aspect-ratio: 1 / 1;
+
+  object-fit: cover;
+
+}
+
+
+
+/* Quantity select styles */
+
+.u65z8 {
+
+  padding: 0.5rem 2rem 0.5rem 0.75rem;
+
+  background-position: right 0.5rem center;
+
+  background-repeat: no-repeat;
+
+  background-size: 1rem;
+
+}
+
+
+
+/* Order summary styles */
+
+.wxwa6 {
+
+  grid-column: span 1;
+
+}
+
+
+
+@media (min-width: 768px) {
+
+  .wxwa6 {
+
+    grid-column: span 1;
+
+  }
+
+}
+
+
+
+.i2fgn {
+
+  position: sticky;
+
+  top: 5rem;
+
+}
+
+
+
+/* Dropdown menu styles */
+
+.bfnb1 {
+
+  width: 280px;
+
+}
+
+
+
+@media (min-width: 640px) {
+
+  .bfnb1 {
+
+    width: 320px;
+
+  }
+
+}
+
+
+
+/* Input group styles */
+
+.u13cj {
+
+  border-top-right-radius: 0;
+
+  border-bottom-right-radius: 0;
+
+}
+
+
+
+.n6389 {
+
+  border-right: none;
+
+}
+
+
+
+/* PayPal button styles */
+
+.u2lz3 {
+
+  height: 30px;
+
+  width: auto;
+
+}
+
+
+
+/* Carousel slide spacing */
+
+.lw3pa {
+
+  padding: 0 0.5rem;
+
+}
+
+
+
+.obsaw {
+
+  scroll-snap-align: start;
+
+}
+
+
+
+/* Loading indicator animation */
+
+@keyframes spin {
+
+  from {
+
+    transform: rotate(0deg);
+
+  }
+
+  to {
+
+    transform: rotate(360deg);
+
+  }
+
+}
+
+
+
+.ezhux {
+
+  animation: spin 1s linear infinite;
+
+}
+
+
+
+/* Toast-like message for favorites */
+
+.favorite-toast {
+
+  position: fixed;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background-color: #1f2937;
+
+  color: white;
+
+  padding: 6px 16px;
+
+  border-radius: 40px;
+
+  font-size: 0.75rem;
+
+  z-index: 1000;
+
+  pointer-events: none;
+
+}
+
+
+
+.dark .favorite-toast {
+
+  background-color: #374151;
+
+}
+

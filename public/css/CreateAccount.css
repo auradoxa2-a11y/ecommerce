@@ -1,0 +1,440 @@
+﻿/* /public/css/CreateAccount.css */
+
+
+
+/* Extracted from inline style attributes and <style> blocks */
+
+
+
+/* Theme selector styles */
+
+.theme-selector-option[data-value="light"] .theme-selector-icon {
+
+  background-color: #ffffff;
+
+  border-color: #e5e7eb;
+
+}
+
+
+
+/* Form input focus states */
+
+input:focus,
+
+textarea:focus,
+
+select:focus {
+
+  outline: none;
+
+  border-color: var(--color-primary-500);
+
+  box-shadow: 0 0 0 2px rgba(var(--color-primary-500-rgb), 0.2);
+
+}
+
+
+
+/* Button hover states */
+
+button:active {
+
+  transform: translateY(1px);
+
+}
+
+
+
+/* Strong password hint styles */
+
+.hs-strong-password-active\:text-teal-500 {
+
+  color: #14b8a6;
+
+}
+
+
+
+/* Dark mode strong password hint */
+
+.dark .hs-strong-password-active\:text-teal-500 {
+
+  color: #14b8a6;
+
+}
+
+
+
+/* Checkbox and radio styling */
+
+input[type="checkbox"]:checked,
+
+input[type="radio"]:checked {
+
+  background-color: var(--color-primary-500);
+
+  border-color: var(--color-primary-500);
+
+}
+
+
+
+/* Checkbox and radio transition */
+
+input[type="checkbox"],
+
+input[type="radio"] {
+
+  transition: all 0.2s ease-in-out;
+
+}
+
+
+
+/* Strong password hint list item spacing */
+
+[data-hs-strong-password-hints-rule-text] {
+
+  transition: color 0.2s ease-in-out;
+
+}
+
+
+
+/* Strong password hint icon wrapper */
+
+[data-check],
+
+[data-uncheck] {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 1.5rem;
+
+  height: 1.5rem;
+
+}
+
+
+
+/* Strong password hint uncheck state */
+
+[data-uncheck] {
+
+  width: 1.5rem;
+
+  height: 1.5rem;
+
+  border-radius: 9999px;
+
+  border: 1.5px solid currentColor;
+
+}
+
+
+
+/* Strong password hint active state text color */
+
+.hs-strong-password-active {
+
+  color: #14b8a6;
+
+}
+
+
+
+/* Disabled button styles */
+
+button:disabled,
+
+button.disabled,
+
+input:disabled,
+
+textarea:disabled,
+
+select:disabled {
+
+  opacity: 0.5;
+
+  pointer-events: none;
+
+  cursor: not-allowed;
+
+}
+
+
+
+/* Radio button custom styles */
+
+input[type="radio"] {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  background-color: transparent;
+
+  border: 1.5px solid var(--color-gray-300);
+
+  border-radius: 50%;
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+  position: relative;
+
+  cursor: pointer;
+
+}
+
+
+
+input[type="radio"]:checked {
+
+  border-color: var(--color-primary-500);
+
+  background-color: var(--color-primary-500);
+
+  box-shadow: inset 0 0 0 3px white;
+
+}
+
+
+
+.dark input[type="radio"]:checked {
+
+  box-shadow: inset 0 0 0 3px var(--color-gray-900);
+
+}
+
+
+
+/* Checkbox custom styles */
+
+input[type="checkbox"] {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  background-color: transparent;
+
+  border: 1.5px solid var(--color-gray-300);
+
+  border-radius: 0.25rem;
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+  position: relative;
+
+  cursor: pointer;
+
+}
+
+
+
+input[type="checkbox"]:checked {
+
+  border-color: var(--color-primary-500);
+
+  background-color: var(--color-primary-500);
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+
+  background-position: center;
+
+}
+
+
+
+/* Date input styling */
+
+input[type="date"] {
+
+  position: relative;
+
+}
+
+
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+
+  background-color: transparent;
+
+  cursor: pointer;
+
+  opacity: 0.6;
+
+  transition: opacity 0.2s ease;
+
+}
+
+
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+
+  opacity: 1;
+
+}
+
+
+
+/* Layout spacing utilities */
+
+.space-y-8 > * + * {
+
+  margin-top: 2rem;
+
+}
+
+
+
+.space-y-5 > * + * {
+
+  margin-top: 1.25rem;
+
+}
+
+
+
+.space-y-4 > * + * {
+
+  margin-top: 1rem;
+
+}
+
+
+
+.space-y-3 > * + * {
+
+  margin-top: 0.75rem;
+
+}
+
+
+
+.space-y-2 > * + * {
+
+  margin-top: 0.5rem;
+
+}
+
+
+
+/* Flex alignment utilities */
+
+.items-center {
+
+  align-items: center;
+
+}
+
+
+
+.justify-between {
+
+  justify-content: space-between;
+
+}
+
+
+
+/* Max width container */
+
+.max-w-[85rem] {
+
+  max-width: 85rem;
+
+}
+
+
+
+/* Margin and padding utilities */
+
+.mx-auto {
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}
+
+
+
+.w-full {
+
+  width: 100%;
+
+}
+
+
+
+/* Header positioning */
+
+header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 50;
+
+  background-color: var(--color-background);
+
+  backdrop-filter: blur(8px);
+
+}
+
+
+
+/* Main content padding */
+
+main {
+
+  padding-top: 1rem;
+
+  padding-bottom: 2rem;
+
+}
+
+
+
+/* Responsive padding */
+
+@media (min-width: 640px) {
+
+  main {
+
+    padding-top: 1.5rem;
+
+    padding-bottom: 3rem;
+
+  }
+
+}
+
+
+
+@media (min-width: 1024px) {
+
+  main {
+
+    padding-top: 2rem;
+
+    padding-bottom: 4rem;
+
+  }
+
+}
+

@@ -1,0 +1,382 @@
+﻿/* Extracted inline styles from Checkout HTML */
+
+
+
+/* ApexCharts tooltip customizations */
+
+.apexcharts-tooltip.apexcharts-theme-light {
+
+  background-color: transparent !important;
+
+  border: none !important;
+
+  box-shadow: none !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip {
+
+  background: var(--color-primary-600) !important;
+
+  border-color: var(--color-primary-600) !important;
+
+}
+
+
+
+.apexcharts-xaxistooltip:after,
+
+.apexcharts-xaxistooltip:before {
+
+  border-bottom-color: var(--color-primary-600) !important;
+
+}
+
+
+
+/* Theme CSS variables - from hs-brand-variables */
+
+:root[data-theme="theme-olive"],
+
+[data-theme="theme-olive"] {
+
+  --primary-50: var(--color-avocado-50);
+
+  --primary-100: var(--color-avocado-100);
+
+  --primary-200: var(--color-avocado-200);
+
+  --primary-300: var(--color-avocado-300);
+
+  --primary-400: var(--color-avocado-400);
+
+  --primary-500: var(--color-avocado-500);
+
+  --primary-600: var(--color-avocado-600);
+
+  --primary-700: var(--color-avocado-700);
+
+  --primary-800: var(--color-avocado-800);
+
+  --primary-900: var(--color-avocado-900);
+
+  --primary-950: var(--color-avocado-950);
+
+}
+
+
+
+/* Utility classes for accessibility */
+
+.rfrdb {
+
+  position: absolute;
+
+  width: 1px;
+
+  height: 1px;
+
+  padding: 0;
+
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+
+  border-width: 0;
+
+}
+
+
+
+/* Scrollbar styling for various components */
+
+[class*="scrollbar"] {
+
+  scrollbar-width: thin;
+
+}
+
+
+
+/* Dark mode support */
+
+.dark {
+
+  color-scheme: dark;
+
+}
+
+
+
+.light {
+
+  color-scheme: light;
+
+}
+
+
+
+/* Focus outlines for accessibility */
+
+.focus\:outline-hidden:focus {
+
+  outline: 2px solid transparent;
+
+  outline-offset: 2px;
+
+}
+
+
+
+/* Disabled state styles */
+
+.disabled\:opacity-50:disabled {
+
+  opacity: 0.5;
+
+}
+
+
+
+.disabled\:pointer-events-none:disabled {
+
+  pointer-events: none;
+
+}
+
+
+
+/* Progress bar styles */
+
+[role="progressbar"] {
+
+  background-color: #e5e7eb;
+
+  border-radius: 9999px;
+
+  height: 4px;
+
+  overflow: hidden;
+
+}
+
+
+
+.dark [role="progressbar"] {
+
+  background-color: #374151;
+
+}
+
+
+
+[role="progressbar"] > div {
+
+  background-color: #f97316;
+
+  border-radius: 9999px;
+
+  height: 100%;
+
+}
+
+
+
+/* Progress step specific color for completed step */
+
+[role="progressbar"] .pm6ks {
+
+  background-color: #22c55e;
+
+}
+
+
+
+/* Dropdown menu styles */
+
+.bfnb1 {
+
+  width: 280px;
+
+}
+
+
+
+@media (min-width: 640px) {
+
+  .bfnb1 {
+
+    width: 320px;
+
+  }
+
+}
+
+
+
+/* Input group styles */
+
+.u13cj {
+
+  border-top-right-radius: 0;
+
+  border-bottom-right-radius: 0;
+
+}
+
+
+
+.n6389 {
+
+  border-right: none;
+
+}
+
+
+
+/* Checkbox and radio styles */
+
+input[type="checkbox"].checked\:bg-primary-checked:checked,
+
+input[type="radio"].checked\:bg-primary-checked:checked {
+
+  background-color: var(--primary-600);
+
+  border-color: var(--primary-600);
+
+}
+
+
+
+/* Select component styles */
+
+.hs-select-disabled\:opacity-50:disabled {
+
+  opacity: 0.5;
+
+}
+
+
+
+.hs-select-disabled\:pointer-events-none:disabled {
+
+  pointer-events: none;
+
+}
+
+
+
+/* Overlay styles */
+
+.hs-overlay {
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+
+}
+
+
+
+.hs-overlay-open\:opacity-100 {
+
+  opacity: 1;
+
+}
+
+
+
+.hs-overlay-open\:duration-500 {
+
+  transition-duration: 500ms;
+
+}
+
+
+
+/* Header and layout specific styles */
+
+.cyqbg {
+
+  min-height: 100vh;
+
+}
+
+
+
+/* Progress step counter styles */
+
+.uglyd {
+
+  transition: width 0.3s ease;
+
+}
+
+
+
+/* Order summary sticky positioning */
+
+.i2fgn {
+
+  position: sticky;
+
+  top: 2rem;
+
+}
+
+
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+
+  .before\:hidden::before {
+
+    display: none;
+
+  }
+
+}
+
+
+
+/* Toast-like message for actions */
+
+.action-toast {
+
+  position: fixed;
+
+  bottom: 20px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  background-color: #1f2937;
+
+  color: white;
+
+  padding: 6px 16px;
+
+  border-radius: 40px;
+
+  font-size: 0.75rem;
+
+  z-index: 1000;
+
+  pointer-events: none;
+
+}
+
+
+
+.dark .action-toast {
+
+  background-color: #374151;
+
+}
+

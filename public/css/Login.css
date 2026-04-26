@@ -1,0 +1,360 @@
+﻿/* /public/css/Login.css */
+
+
+
+/* Extracted from inline style attributes and <style> blocks */
+
+
+
+/* Layout spacing utilities */
+
+.space-y-8 > * + * {
+
+  margin-top: 2rem;
+
+}
+
+
+
+.space-y-4 > * + * {
+
+  margin-top: 1rem;
+
+}
+
+
+
+.space-y-3 > * + * {
+
+  margin-top: 0.75rem;
+
+}
+
+
+
+/* Text sizes */
+
+.text-[13px] {
+
+  font-size: 13px;
+
+}
+
+
+
+/* Max width container */
+
+.max-w-[85rem] {
+
+  max-width: 85rem;
+
+}
+
+
+
+/* Margin utilities */
+
+.mx-auto {
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}
+
+
+
+/* Width utilities */
+
+.w-full {
+
+  width: 100%;
+
+}
+
+
+
+/* Header positioning */
+
+header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 50;
+
+  background-color: var(--color-background);
+
+  backdrop-filter: blur(8px);
+
+}
+
+
+
+/* Main content padding */
+
+main {
+
+  padding-top: 1rem;
+
+  padding-bottom: 2rem;
+
+}
+
+
+
+/* Responsive padding */
+
+@media (min-width: 640px) {
+
+  main {
+
+    padding-top: 1.5rem;
+
+    padding-bottom: 3rem;
+
+  }
+
+}
+
+
+
+@media (min-width: 1024px) {
+
+  main {
+
+    padding-top: 2rem;
+
+    padding-bottom: 4rem;
+
+  }
+
+}
+
+
+
+/* Footer positioning */
+
+footer {
+
+  position: fixed;
+
+  bottom: 0;
+
+  width: 100%;
+
+  z-index: 40;
+
+}
+
+
+
+@media (max-width: 768px) {
+
+  footer {
+
+    position: relative;
+
+  }
+
+}
+
+
+
+/* Button focus styles */
+
+button:focus,
+
+a:focus {
+
+  outline: none;
+
+}
+
+
+
+/* Disabled styles */
+
+button:disabled,
+
+button.disabled,
+
+a.disabled {
+
+  opacity: 0.5;
+
+  pointer-events: none;
+
+  cursor: not-allowed;
+
+}
+
+
+
+/* Checkbox styling */
+
+input[type="checkbox"] {
+
+  appearance: none;
+
+  -webkit-appearance: none;
+
+  background-color: transparent;
+
+  border: 1.5px solid var(--color-gray-300);
+
+  border-radius: 0.25rem;
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+  position: relative;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease-in-out;
+
+}
+
+
+
+input[type="checkbox"]:checked {
+
+  border-color: var(--color-primary-500);
+
+  background-color: var(--color-primary-500);
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+
+  background-position: center;
+
+}
+
+
+
+/* Dark mode checkbox */
+
+.dark input[type="checkbox"] {
+
+  border-color: var(--color-gray-600);
+
+}
+
+
+
+/* Form input focus states */
+
+input:focus {
+
+  outline: none;
+
+  border-color: var(--color-primary-500);
+
+  box-shadow: 0 0 0 2px rgba(var(--color-primary-500-rgb), 0.2);
+
+}
+
+
+
+/* Button active state */
+
+button:active {
+
+  transform: translateY(1px);
+
+}
+
+
+
+/* Password toggle button positioning */
+
+.password-toggle {
+
+  position: absolute;
+
+  right: 0.75rem;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  cursor: pointer;
+
+}
+
+
+
+/* Password toggle icon sizes */
+
+.password-toggle svg {
+
+  width: 1.25rem;
+
+  height: 1.25rem;
+
+}
+
+
+
+/* List separator dots */
+
+.footer-list-item-separator::after {
+
+  content: "";
+
+  position: absolute;
+
+  top: 50%;
+
+  right: 0;
+
+  transform: translateY(-50%);
+
+  width: 3px;
+
+  height: 3px;
+
+  background-color: var(--color-surface-3);
+
+  border-radius: 50%;
+
+}
+
+
+
+/* Dark mode button active state */
+
+.hs-dark-mode-active\:flex {
+
+  display: none;
+
+}
+
+
+
+.hs-dark-mode-active:is(.dark .hs-dark-mode-active\:flex, .dark.hs-dark-mode-active\:flex) {
+
+  display: flex;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:hidden {
+
+  display: none;
+
+}
+
+
+
+.dark .hs-dark-mode-active\:flex {
+
+  display: flex;
+
+}
+
